@@ -25,4 +25,4 @@ class ProductTestCase(TestCase):
             price=500000
         )
 
-        self.assertEqual(str(product), "Desktop")
+        self.assertEqual(str(product), "Phone")
